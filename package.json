@@ -1,11 +1,12 @@
 {
   "name": "@komelt/artcraft",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "Distributes the ArtCraft skill for local creative workflows.",
   "files": [
     "index.mjs",
     "openclaw.plugin.json",
+    "assets",
     "skills"
   ],
   "openclaw": {
