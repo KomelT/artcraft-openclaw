@@ -1,0 +1,17 @@
+{
+  "id": "artcraft",
+  "name": "ArtCraft",
+  "description": "Distributes the ArtCraft skill for local creative workflows.",
+  "version": "1.0.0",
+  "skills": [
+    "./skills"
+  ],
+  "configSchema": {
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+  },
+  "activation": {
+    "onStartup": false
+  }
+}
