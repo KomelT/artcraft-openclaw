@@ -1,8 +1,15 @@
 {
   "name": "@komelt/artcraft",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "type": "module",
   "description": "Distributes the ArtCraft skill for local creative workflows.",
+  "scripts": {
+    "build": "node --check index.mjs",
+    "test": "node --test test/*.test.mjs",
+    "pack:check": "sh scripts/pack.sh",
+    "verify": "npm run build && npm test && npm run pack:check",
+    "test:integration": "sh scripts/pack.sh integration"
+  },
   "files": [
     "index.mjs",
     "openclaw.plugin.json",

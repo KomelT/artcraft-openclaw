@@ -1,0 +1,10 @@
+services:
+  gateway:
+    image: ${ARTCRAFT_IMAGE:-artcraft-test:2026.12.20}
+    network_mode: none
+    entrypoint: ["sh", "/tmp/probe.sh"]
+    environment:
+      EXPECTED_VERSION: ${EXPECTED_VERSION:?missing package version}
+      HOME: /tmp/fresh
+      OPENCLAW_STATE_DIR: /tmp/fresh/state
+      npm_config_offline: "true"
